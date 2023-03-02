@@ -1,4 +1,4 @@
-¡Bienvenidx a la wiki de JaveMovil20!
+¡Bienvenidx a la wiki de JaveMovil2.0!
 
 La universidad Javeriana se caracteriza por ser una institución cuyo propósito es estar al servicio de la comunidad, muy enfocada por estar conectada con su comunidad educativa y que se preocupa porque sus estudiantes reciban la mejor educación y tengan acceso a los mejores recursos e instalaciones que hay disponibles para su desarrollo profesional.
  
