@@ -15,6 +15,7 @@ Somos una "expansión" de las características ofrecidas por la aplicación Jave
 * Información de los edificios que componen el campus (Historia, ubicación, información de la instalación, noticias recientes).
 * Escaneo por QR para conocer las reservas que pueda tener una sala, salón, auditorio o espacio reservable.
 * Reserva de espacios a través de la aplicación con la característica de QR.
+* Notificaciones Push que permiten saber a los usuarios cuantas personas registradas en la app se encuentran en el mismo edificio.
 
 
 ### Acá puedes encontrar una presentación describiendo nuestro _Business Model_ e identificando algunos puntos clave de nuestra aplicación: [Business Model Canvas](https://www.canva.com/design/DAFaBQmE7Ww/h2_RQEgddOCyCSHZYoGqXA/view?utm_content=DAFaBQmE7Ww&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
