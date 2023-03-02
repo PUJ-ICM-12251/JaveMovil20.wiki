@@ -1,6 +1,6 @@
 # ¡Bienvenidx a la wiki de JaveMovil2.0!
 
-La universidad Javeriana se caracteriza por ser una institución cuyo propósito es estar al servicio de la comunidad, muy enfocada por estar conectada con su comunidad educativa y que se preocupa porque sus estudiantes reciban la mejor educación y tengan acceso a los mejores recursos e instalaciones que hay disponibles para su desarrollo profesional.
+La Universidad Javeriana se caracteriza por ser una institución cuyo propósito es estar al servicio de la comunidad, muy enfocada por estar conectada con su comunidad educativa y que se preocupa porque sus estudiantes reciban la mejor educación y tengan acceso a los mejores recursos e instalaciones que hay disponibles para su desarrollo profesional.
  
 Recientemente han lanzado la aplicación JaveMovil que facilita el propósito de la institución y que ofrece a los estudiantes herramientas que hacen más fácil la ajetreada vida estudiantil dentro y fuera del campus. Basados en esto, queremos facilitar aún más la vida de los estudiantes para que conecten de mejor manera con la institución.
 
