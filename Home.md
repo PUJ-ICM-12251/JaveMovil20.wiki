@@ -20,4 +20,4 @@ Somos una "expansión" de las características ofrecidas por la aplicación Jave
 
 ### Acá puedes encontrar una presentación describiendo nuestro _Business Model_ e identificando algunos puntos clave de nuestra aplicación: [Business Model Canvas](https://www.canva.com/design/DAFaBQmE7Ww/h2_RQEgddOCyCSHZYoGqXA/view?utm_content=DAFaBQmE7Ww&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-### Y también acá puedes encontrar un documento con la descripción de las Historias de Usuario más importantes del proyecto: [https://docs.google.com/document/d/1FTU1AlWdcLwMmIlH8jFbR4_FpT9eMSdwmvw8LMFdeR0/edit?usp=sharing](Historias de Usuario JaveMovil2.0)
+### Y también acá puedes encontrar un documento con la descripción de las Historias de Usuario más importantes del proyecto: [Historias de Usuario JaveMovil2.0](https://docs.google.com/document/d/1FTU1AlWdcLwMmIlH8jFbR4_FpT9eMSdwmvw8LMFdeR0/edit?usp=sharing)
